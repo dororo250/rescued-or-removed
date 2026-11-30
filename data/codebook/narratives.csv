@@ -1,0 +1,7 @@
+code,label,definition,indicators_en,indicators_ru,indicators_uk
+N0,Denial,"Flat denial that any deportation or abduction happened, without a specific alternative story","""we didn't kidnap anyone""; ""fake""; ""lies""","не похищали; фейк; ложь","не викрадали; фейк; брехня"
+N1,Rescue or evacuation,"Transfers presented as humanitarian evacuation or rescue from danger","evacuated; rescued; saved; taken to safety","эвакуация; спасли; вывезли в безопасное место","евакуація; врятували; вивезли в безпечне місце"
+N2,Russian identity,"Children presented as really Russian or as naturally belonging to Russia","Russian children; our children; returned home","русские дети; наши дети; вернулись домой","російські діти; наші діти; повернулися додому"
+N3,Benign care,"Children presented as safe, happy and well cared for; camps presented as recreation or education","summer camp; holiday; care; new family; happy","лагерь; отдых; забота; новая семья","табір; відпочинок; турбота; нова сім'я"
+N4,Discrediting accountability,"The ICC, investigators or Western governments presented as biased, political or illegitimate","politically motivated; Western pressure; illegitimate court","политически мотивированный; давление Запада; нелегитимный","політично вмотивований; тиск Заходу; нелегітимний"
+N5,Bargaining or exchange,"Children's return framed as a matter for exchanges or negotiations","exchange; swap; negotiations; list","обмен; переговоры; списки","обмін; переговори; списки"
