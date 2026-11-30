@@ -12,6 +12,11 @@ The reports below are copyrighted, so this repository does not include them. Dow
 
 ## Files
 
+### `raw/scale_and_scope.csv`
+Figures that put the project's numbers in context: children under occupation, deportations and transfers, returns, children traced into adoption, and the wider system of camps, youth movements, cadet classes and military training. Transcribed by hand with the source page and exact wording. The `kind` column records how each figure was produced: verified individually, reported, estimate, or self-reported by a Russian organisation (which may be inflated or incomplete).
+
+The returns figure comes from the article; add its link. The Georgetown report's figures are themselves drawn from monitoring by Almenda, the OSCE Moscow Mechanism and Russian organisations' own reports.
+
 ### `raw/evidence_yale_2024.csv`
 Aggregate figures transcribed by hand from the Yale report, with the PDF page and the report's own wording for each, so every number can be checked. **Aggregate counts only: no information about individual children.**
 
