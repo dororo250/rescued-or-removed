@@ -60,6 +60,8 @@ jupyter notebook
 
 Run the notebooks in order, 00 to 03.
 
+Print-ready versions of the scale chart and the policy timeline, sized for an A4 page in a Times-style font with no title inside the image, are made by `python scripts/paper_figures.py` and saved in `figures/paper/`.
+
 ## Limitations
 
 - Yale's counts cover only children whose identities could be confirmed; they are minimums.
